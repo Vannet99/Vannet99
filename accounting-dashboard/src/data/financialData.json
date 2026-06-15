@@ -1,0 +1,49 @@
+{
+  "company": {
+    "name": "Vannet Holdings",
+    "fiscalYear": "2026",
+    "currency": "USD"
+  },
+  "summary": {
+    "totalRevenue": 284650,
+    "totalExpenses": 168320,
+    "netProfit": 116330,
+    "cashBalance": 92480,
+    "revenueChange": 8.4,
+    "expensesChange": 3.1,
+    "profitChange": 14.7,
+    "cashChange": -2.6
+  },
+  "monthly": [
+    { "month": "Jan", "revenue": 38200, "expenses": 24100 },
+    { "month": "Feb", "revenue": 41500, "expenses": 25600 },
+    { "month": "Mar", "revenue": 39800, "expenses": 27800 },
+    { "month": "Apr", "revenue": 45200, "expenses": 26200 },
+    { "month": "May", "revenue": 47650, "expenses": 29800 },
+    { "month": "Jun", "revenue": 52300, "expenses": 30100 },
+    { "month": "Jul", "revenue": 50100, "expenses": 31200 },
+    { "month": "Aug", "revenue": 53800, "expenses": 32450 },
+    { "month": "Sep", "revenue": 49600, "expenses": 29900 },
+    { "month": "Oct", "revenue": 55200, "expenses": 33800 },
+    { "month": "Nov", "revenue": 58400, "expenses": 35200 },
+    { "month": "Dec", "revenue": 61900, "expenses": 37100 }
+  ],
+  "expenseBreakdown": [
+    { "category": "Payroll", "value": 78500, "color": "#6366f1" },
+    { "category": "Rent & Utilities", "value": 24600, "color": "#22c55e" },
+    { "category": "Marketing", "value": 19800, "color": "#f59e0b" },
+    { "category": "Software & Tools", "value": 14200, "color": "#ec4899" },
+    { "category": "Travel", "value": 11400, "color": "#06b6d4" },
+    { "category": "Other", "value": 19820, "color": "#94a3b8" }
+  ],
+  "transactions": [
+    { "id": "TX-1042", "date": "2026-06-12", "description": "Invoice #2031 - Acme Corp", "category": "Sales Revenue", "type": "income", "amount": 8400, "status": "completed" },
+    { "id": "TX-1041", "date": "2026-06-11", "description": "AWS Cloud Services", "category": "Software & Tools", "type": "expense", "amount": 1240, "status": "completed" },
+    { "id": "TX-1040", "date": "2026-06-10", "description": "Payroll - June (1st half)", "category": "Payroll", "type": "expense", "amount": 18200, "status": "completed" },
+    { "id": "TX-1039", "date": "2026-06-09", "description": "Invoice #2030 - Bluewave Ltd", "category": "Sales Revenue", "type": "income", "amount": 5600, "status": "pending" },
+    { "id": "TX-1038", "date": "2026-06-07", "description": "Office Rent - June", "category": "Rent & Utilities", "type": "expense", "amount": 4200, "status": "completed" },
+    { "id": "TX-1037", "date": "2026-06-05", "description": "Google Ads Campaign", "category": "Marketing", "type": "expense", "amount": 2350, "status": "completed" },
+    { "id": "TX-1036", "date": "2026-06-03", "description": "Invoice #2029 - Nimbus Tech", "category": "Sales Revenue", "type": "income", "amount": 12500, "status": "completed" },
+    { "id": "TX-1035", "date": "2026-06-01", "description": "Client Flight - Conference", "category": "Travel", "type": "expense", "amount": 890, "status": "completed" }
+  ]
+}
